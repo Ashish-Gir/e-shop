@@ -28,7 +28,7 @@ const Home = () => {
         <div className="col-lg-3 col-md-6 feature-col">
           <div className="feature-content">
             <i className="fa fa-shield" />
-            <h2>Trusted Shopping</h2>
+            <h2>Trusted Shopping !</h2>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit
             </p>
