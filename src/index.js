@@ -19,15 +19,12 @@ import Category from './Components/Category';
 import MultiUserData from './Components/MultiUserData';
 import SingleUsrData from './Components/SingleUserData';
 import SearchProducts from './Components/SearchProducts';
-import SuccessPage from './Components/SuccessPage';
-import FailedPage from './Components/FailedPage';
-import TestCors from './Components/TestCors';
-import Test from './Components/Test';
+import { HashRouter } from "react-router-dom";
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <>
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Header/>}>
           <Route index element={<Home />} />
@@ -43,18 +40,14 @@ root.render(
           <Route path="/singleUserData/:id" element={<SingleUsrData/>} />
           <Route path="/searchProducts" element={<SearchProducts/>} />
           <Route path="/category/:cn" element={<Category/>} />
-          <Route path="/success" element={<SuccessPage/>} />
-          <Route path="/failed" element={<FailedPage/>} />
-          <Route path="/textCors" element={<TestCors/>} />
-          <Route path="/test" element={<Test/>} />
-
+         
           
         </Route>
     
       </Routes>
           <Footer/>
 
-    </BrowserRouter>
+    </HashRouter>
   
   </>
 );

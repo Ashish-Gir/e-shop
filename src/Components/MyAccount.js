@@ -10,23 +10,13 @@ function getdate(obj) {
 }
  
 const MyAccount = () => {
-  const stripe = require("stripe")(
-    "sk_test_51PmsfFFoN3UtxkOD2nmADxM5HiPumJsnCnOrdZrJ3Hu2uCmJ9JSSZbVylp67YLXmN4nbki2ziNQU07R7VXiyZuNk004a75Xa84"
-  );
+  const stripe = "12122"
   const navigate = useNavigate();
   const [currentUser, setcurrentUser] = useState([]);
   const [OrdersList, setOrdersList] = useState([]);
 
   const id = localStorage.getItem("data");
   const sessionId = localStorage.getItem("sessionId");
-
-  const get_session_data = async () => {
-    const lineItems = await stripe.checkout.sessions.listLineItems(
-      `${sessionId}`
-    );
-    console.log(lineItems);
-    setOrdersList(lineItems.data);
-  };
 
   useEffect(() => {
     if (id == undefined || id == null) {
@@ -38,9 +28,7 @@ const MyAccount = () => {
           setcurrentUser(usr);
         });
 
-      if (sessionId != null || sessionId != undefined) {
-        get_session_data();
-      }
+   
     }
   }, [id, sessionId]);
 

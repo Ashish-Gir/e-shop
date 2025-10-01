@@ -387,10 +387,8 @@ const CheckOut = () => {
                   </div>
                   <div className="checkout-btn">
                     {/* <button>Place Order</button> */}
-                  <form action="http://localhost:1111/create-checkout-session" method="POST">
-                  <input name="cartDetails" type="text" value={JSON.stringify(userCartDetails)} hidden/>
-      <button type="submit" className="checkout-btn">Checkout</button>
-    </form>
+            <button type="submit" className="checkout-btn">Checkout</button>
+
                   </div>
                 </div>
               </div>

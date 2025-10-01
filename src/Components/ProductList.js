@@ -10,8 +10,7 @@ const ProductList = () => {
   const [skipCount, setskipCount] = useState(0);
   const [sort, setsort] = useState("");
 
-  // 'https://dummyjson.com/products?sortBy=title&order=asc'
-
+  
   useEffect(() => {
     fetch(`https://dummyjson.com/products?limit=10&skip=${skipCount}&${sort}`)
       .then((res) => res.json())
